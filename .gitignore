@@ -1,0 +1,8 @@
+# The bounty kit (RULES, cli, harness, examples, scorer) — not part of the entry
+u-luna-dev-exact-exact-cover-benchmark-python-7f09e299-kit/
+kit/
+kit.tar.gz
+competition.json
+requirements.json
+__pycache__/
+*.pyc
